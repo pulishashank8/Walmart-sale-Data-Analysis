@@ -1,11 +1,9 @@
-# Walmart Sales Data Analysis (SQL + Python)
-
-This is my **SQL + Python project** on Walmart sales data.  
-I built it from scratch to practice **end-to-end data handling, cleaning, database integration, and SQL business analysis**.
-
+## Walmart Sales Data Analysis : Built an end-to-end data pipeline using Pandas and MySQL to clean, structure, and analyze Walmart sales data. Conducted SQL-driven business analysis to uncover revenue trends, top categories, customer behavior, and profitability insights.
 ---
-
 ## Project Overview
+This project demonstrates end-to-end data handling, cleaning, database integration, and business analysis using Python and MySQL.
+The dataset (10k Walmart sales records) was sourced from Kaggle, cleaned with Pandas, and loaded into MySQL for SQL-driven analysis.
+
 - **Tools Used**: Visual Studio Code (VS Code), Python, MySQL  
 - **Goal**: Create a structured workspace in VS Code, organize folders, handle datasets, and perform SQL-based business analysis.  
 
